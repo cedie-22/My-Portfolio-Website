@@ -3,7 +3,7 @@ const personalData = {
   name: 'CEDRIC PAGULAYAN',
   photo: 'profile.png', //Add your photo in "images" folder
   profession: 'Student',
-  email: 'cedricpagulayan19@gmail.com',
+  email: 'cedy01@gmail.com',
   contactNumber: '01234567891',
   adress: 'Somewhere, here on, Earth',
   fbLink: 'https://www.facebook.com/CJ022225',
@@ -84,6 +84,7 @@ const personalData = {
             }
           ],
 }
+
 
 
 
